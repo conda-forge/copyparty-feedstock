@@ -1,6 +1,6 @@
 context:
   name: copyparty
-  version: "1.20.28"
+  version: "1.20.29"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 642c6c46ce3bc268fb188504cd8019946c34d0b06913d4be5316fb8aa857b448
+  sha256: d5a7b17e91f84d32a54477ad6643d47b50bb2a9c7eb486da489da6f5e5711a1c
 
 build:
   script: python -m pip install . -vv
